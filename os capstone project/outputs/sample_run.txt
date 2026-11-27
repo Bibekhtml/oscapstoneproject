@@ -1,0 +1,23 @@
+OS RESOURCE LAB | Shared Resource Benchmark
+====================================================================
+CPU SCHEDULING
+Algorithm       Avg wait    Avg turnaround    Avg response    Gantt timeline
+FCFS                3.75             6.50            3.75    P1[0-5] | P2[5-8] | P3[8-9] | P4[9-11]
+SJF                 3.00             5.75            3.00    P1[0-5] | P3[5-6] | P4[6-8] | P2[8-11]
+ROUND_ROBIN         4.25             7.00            1.50    P1[0-2] | P2[2-4] | P3[4-5] | P1[5-7] | P4[7-9] | P2[9-10] | P1[10-11]
+
+MEMORY PLACEMENT
+Strategy        Allocated    Failed    Internal fragmentation    Utilization
+FIRST_FIT               3         1                       559       76.47%
+BEST_FIT                4         0                       433       94.12%
+WORST_FIT               3         1                       659       82.35%
+
+BANKER'S SAFETY CHECK
+State: SAFE
+Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+DISK SCHEDULING
+Algorithm    Total head movement    Average per request    Service order
+FCFS                            640                 80.00    98 -> 183 -> 37 -> 122 -> 14 -> 124 -> 65 -> 67
+SSTF                            236                 29.50    65 -> 67 -> 37 -> 14 -> 98 -> 122 -> 124 -> 183
+SCAN (up)                       331                 41.38    65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 199 -> 37 -> 14

@@ -1,0 +1,96 @@
+2026-11-13T09:59:40 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-13T10:01:11 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-13T10:04:42 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-13T10:09:03 INFO Completed scenario 'Shared Resource Benchmark' from C:\Users\Asus\Desktop\os capstone project\sample_data\capstone_scenario.json
+2026-11-13T10:14:16 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-13T10:16:02 INFO Completed scenario 'Shared Resource Benchmark' from C:\Users\Asus\Desktop\os capstone project\sample_data\capstone_scenario.json
+2026-11-13T10:23:38 ERROR Scenario run failed: Invalid JSON in C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py: Extra data at line 1.
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 144, in load_scenario
+    data = json.loads(scenario_path.read_text(encoding="utf-8"))
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3 (char 2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\main.py", line 32, in _run
+    scenario = load_scenario(scenario_path)
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 146, in load_scenario
+    raise ValueError(f"Invalid JSON in {scenario_path}: {error.msg} at line {error.lineno}.") from error
+ValueError: Invalid JSON in C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py: Extra data at line 1.
+2026-11-13T10:25:22 ERROR Scenario run failed: Invalid JSON in C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py: Extra data at line 1.
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 144, in load_scenario
+    data = json.loads(scenario_path.read_text(encoding="utf-8"))
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3 (char 2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\main.py", line 32, in _run
+    scenario = load_scenario(scenario_path)
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 146, in load_scenario
+    raise ValueError(f"Invalid JSON in {scenario_path}: {error.msg} at line {error.lineno}.") from error
+ValueError: Invalid JSON in C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py: Extra data at line 1.
+2026-11-13T10:26:43 ERROR Scenario run failed: Could not read scenario file python main.py --scenario sample_data\capstone_scenario.json: No such file or directory.
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 144, in load_scenario
+    data = json.loads(scenario_path.read_text(encoding="utf-8"))
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'python main.py --scenario sample_data\\capstone_scenario.json'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\main.py", line 32, in _run
+    scenario = load_scenario(scenario_path)
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 148, in load_scenario
+    raise ValueError(f"Could not read scenario file {scenario_path}: {error.strerror or error}.") from error
+ValueError: Could not read scenario file python main.py --scenario sample_data\capstone_scenario.json: No such file or directory.
+2026-11-13T10:28:13 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-13T10:30:03 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json
+2026-11-26T20:04:10 INFO Completed scenario 'Shared Resource Benchmark' from C:\Users\Asus\Desktop\os capstone project\sample_data\capstone_scenario.json
+2026-11-26T20:06:04 ERROR Scenario run failed: Could not read scenario file .: Permission denied.
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 144, in load_scenario
+    data = json.loads(scenario_path.read_text(encoding="utf-8"))
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '.'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Asus\Desktop\os capstone project\main.py", line 32, in _run
+    scenario = load_scenario(scenario_path)
+  File "C:\Users\Asus\Desktop\os capstone project\os_simulator\scenario.py", line 148, in load_scenario
+    raise ValueError(f"Could not read scenario file {scenario_path}: {error.strerror or error}.") from error
+ValueError: Could not read scenario file .: Permission denied.
+2026-11-26T20:08:57 INFO Completed scenario 'Shared Resource Benchmark' from sample_data\capstone_scenario.json

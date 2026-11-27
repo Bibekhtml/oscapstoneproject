@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+<title id="title">OS resource algorithm comparison</title>
+<desc id="desc">Bar charts compare CPU average waiting time, disk head movement, and memory partition utilization.</desc>
+<rect width="100%" height="100%" fill="#f5f2eb"/>
+<text x="34" y="42" font-family="Georgia,serif" font-size="24" fill="#172a3a">Algorithm comparison</text>
+<text x="32" y="88" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172a3a">CPU average waiting time</text>
+<text x="32" y="107" font-family="Arial,sans-serif" font-size="11" fill="#52616b">time units</text>
+<text x="32" y="151" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">FCFS</text>
+<rect x="32" y="157" width="185.3" height="18" rx="2" fill="#16697a"/>
+<text x="224.3" y="171" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">3.75</text>
+<text x="32" y="203" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">SJF</text>
+<rect x="32" y="209" width="148.2" height="18" rx="2" fill="#e07a5f"/>
+<text x="187.2" y="223" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">3.00</text>
+<text x="32" y="255" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">ROUND_ROBIN</text>
+<rect x="32" y="261" width="210.0" height="18" rx="2" fill="#6a994e"/>
+<text x="249.0" y="275" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">4.25</text>
+<line x1="32" y1="294" x2="308" y2="294" stroke="#b8c2c4"/>
+<text x="342" y="88" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172a3a">Disk head movement</text>
+<text x="342" y="107" font-family="Arial,sans-serif" font-size="11" fill="#52616b">tracks</text>
+<text x="342" y="151" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">FCFS</text>
+<rect x="342" y="157" width="210.0" height="18" rx="2" fill="#16697a"/>
+<text x="559.0" y="171" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">640.00</text>
+<text x="342" y="203" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">SSTF</text>
+<rect x="342" y="209" width="77.4" height="18" rx="2" fill="#e07a5f"/>
+<text x="426.4" y="223" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">236.00</text>
+<text x="342" y="255" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">SCAN</text>
+<rect x="342" y="261" width="108.6" height="18" rx="2" fill="#6a994e"/>
+<text x="457.6" y="275" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">331.00</text>
+<line x1="342" y1="294" x2="618" y2="294" stroke="#b8c2c4"/>
+<text x="652" y="88" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172a3a">Memory partition utilization</text>
+<text x="652" y="107" font-family="Arial,sans-serif" font-size="11" fill="#52616b">percent</text>
+<text x="652" y="151" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">FIRST_FIT</text>
+<rect x="652" y="157" width="170.6" height="18" rx="2" fill="#16697a"/>
+<text x="829.6" y="171" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">76.47</text>
+<text x="652" y="203" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">BEST_FIT</text>
+<rect x="652" y="209" width="210.0" height="18" rx="2" fill="#e07a5f"/>
+<text x="869.0" y="223" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">94.12</text>
+<text x="652" y="255" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">WORST_FIT</text>
+<rect x="652" y="261" width="183.7" height="18" rx="2" fill="#6a994e"/>
+<text x="842.7" y="275" font-family="Arial,sans-serif" font-size="11" fill="#172a3a">82.35</text>
+<line x1="652" y1="294" x2="928" y2="294" stroke="#b8c2c4"/>
+</svg>

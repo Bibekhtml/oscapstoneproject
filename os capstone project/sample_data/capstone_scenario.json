@@ -1,0 +1,48 @@
+{
+  "scenario_name": "Shared Resource Benchmark",
+  "processes": [
+    {"id": "P1", "arrival": 0, "burst": 5},
+    {"id": "P2", "arrival": 1, "burst": 3},
+    {"id": "P3", "arrival": 2, "burst": 1},
+    {"id": "P4", "arrival": 4, "burst": 2}
+  ],
+  "scheduling": {
+    "algorithms": ["FCFS", "SJF", "ROUND_ROBIN"],
+    "quantum": 2
+  },
+  "memory": {
+    "free_blocks": [100, 500, 200, 300, 600],
+    "requests": [
+      {"id": "J1", "size": 212},
+      {"id": "J2", "size": 417},
+      {"id": "J3", "size": 112},
+      {"id": "J4", "size": 426}
+    ],
+    "strategies": ["FIRST_FIT", "BEST_FIT", "WORST_FIT"]
+  },
+  "deadlock": {
+    "process_ids": ["P0", "P1", "P2", "P3", "P4"],
+    "available": [3, 3, 2],
+    "allocation": [
+      [0, 1, 0],
+      [2, 0, 0],
+      [3, 0, 2],
+      [2, 1, 1],
+      [0, 0, 2]
+    ],
+    "maximum": [
+      [7, 5, 3],
+      [3, 2, 2],
+      [9, 0, 2],
+      [2, 2, 2],
+      [4, 3, 3]
+    ]
+  },
+  "storage": {
+    "disk_size": 200,
+    "head": 53,
+    "direction": "up",
+    "requests": [98, 183, 37, 122, 14, 124, 65, 67],
+    "algorithms": ["FCFS", "SSTF", "SCAN"]
+  }
+}

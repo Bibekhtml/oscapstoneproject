@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OS Resource Lab | Shared Resource Benchmark</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#172a3a;--muted:#52616b;--teal:#16697a;--line:#d5d9d4;--coral:#e07a5f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}
+header{background:#172a3a;color:#fff;padding:36px max(24px,calc((100vw - 1120px)/2)) 30px;border-bottom:5px solid var(--coral)}
+.eyebrow{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#b9d8d8}h1{font:36px/1.1 Georgia,serif;margin:8px 0}header p{margin:0;color:#d4dfde}
+main{max-width:1120px;margin:26px auto;padding:0 24px}section{padding:16px 0 24px;border-bottom:1px solid var(--line)}h2{font:24px Georgia,serif;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.metric{border-top:3px solid var(--teal);padding:12px 0}.metric strong{display:block;font:25px Georgia,serif}.metric span{color:var(--muted);font-size:13px}
+img{display:block;width:100%;height:auto;margin:8px 0}pre{white-space:pre;overflow-x:auto;max-width:100%;background:#fff;padding:18px;border:1px solid var(--line);font:13px/1.55 ui-monospace,Consolas,monospace}
+footer{max-width:1120px;margin:auto;padding:20px 24px;color:var(--muted);font-size:12px}@media(max-width:700px){header{padding:26px 20px}h1{font-size:29px}main{padding:0 18px}.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="eyebrow">Operating systems · capstone simulation</div><h1>OS Resource Lab</h1><p>Integrated resource-management analysis · Shared Resource Benchmark</p></header>
+<main><section><h2>Comparative view</h2><img src="comparison.svg" alt="Algorithm comparison charts"></section>
+<section><h2>Run trace</h2><pre>OS RESOURCE LAB | Shared Resource Benchmark
+====================================================================
+CPU SCHEDULING
+Algorithm       Avg wait    Avg turnaround    Avg response    Gantt timeline
+FCFS                3.75             6.50            3.75    P1[0-5] | P2[5-8] | P3[8-9] | P4[9-11]
+SJF                 3.00             5.75            3.00    P1[0-5] | P3[5-6] | P4[6-8] | P2[8-11]
+ROUND_ROBIN         4.25             7.00            1.50    P1[0-2] | P2[2-4] | P3[4-5] | P1[5-7] | P4[7-9] | P2[9-10] | P1[10-11]
+
+MEMORY PLACEMENT
+Strategy        Allocated    Failed    Internal fragmentation    Utilization
+FIRST_FIT               3         1                       559       76.47%
+BEST_FIT                4         0                       433       94.12%
+WORST_FIT               3         1                       659       82.35%
+
+BANKER&#x27;S SAFETY CHECK
+State: SAFE
+Safe sequence: P1 -&gt; P3 -&gt; P4 -&gt; P0 -&gt; P2
+
+DISK SCHEDULING
+Algorithm    Total head movement    Average per request    Service order
+FCFS                            640                 80.00    98 -&gt; 183 -&gt; 37 -&gt; 122 -&gt; 14 -&gt; 124 -&gt; 65 -&gt; 67
+SSTF                            236                 29.50    65 -&gt; 67 -&gt; 37 -&gt; 14 -&gt; 98 -&gt; 122 -&gt; 124 -&gt; 183
+SCAN (up)                       331                 41.38    65 -&gt; 67 -&gt; 98 -&gt; 122 -&gt; 124 -&gt; 183 -&gt; 199 -&gt; 37 -&gt; 14
+</pre></section>
+<section><h2>Reading the results</h2><div class="grid"><div class="metric"><strong>3</strong><span>CPU scheduling policies compared</span></div><div class="metric"><strong>3</strong><span>Memory placement strategies compared</span></div><div class="metric"><strong>3</strong><span>Disk scheduling policies compared</span></div></div></section></main>
+<footer>OS Resource Lab · Deterministic simulation output · No host resources are modified</footer></body></html>

@@ -1,0 +1,445 @@
+{
+  "scenario_name": "Shared Resource Benchmark",
+  "scheduling": [
+    {
+      "processes": [
+        {
+          "id": "P1",
+          "arrival": 0,
+          "burst": 5,
+          "start": 0,
+          "completion": 5,
+          "turnaround": 5,
+          "waiting": 0,
+          "response": 0
+        },
+        {
+          "id": "P2",
+          "arrival": 1,
+          "burst": 3,
+          "start": 5,
+          "completion": 8,
+          "turnaround": 7,
+          "waiting": 4,
+          "response": 4
+        },
+        {
+          "id": "P3",
+          "arrival": 2,
+          "burst": 1,
+          "start": 8,
+          "completion": 9,
+          "turnaround": 7,
+          "waiting": 6,
+          "response": 6
+        },
+        {
+          "id": "P4",
+          "arrival": 4,
+          "burst": 2,
+          "start": 9,
+          "completion": 11,
+          "turnaround": 7,
+          "waiting": 5,
+          "response": 5
+        }
+      ],
+      "averages": {
+        "waiting": 3.75,
+        "turnaround": 6.5,
+        "response": 3.75
+      },
+      "algorithm": "FCFS",
+      "timeline": [
+        {
+          "id": "P1",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "id": "P2",
+          "start": 5,
+          "end": 8
+        },
+        {
+          "id": "P3",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "id": "P4",
+          "start": 9,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "processes": [
+        {
+          "id": "P1",
+          "arrival": 0,
+          "burst": 5,
+          "start": 0,
+          "completion": 5,
+          "turnaround": 5,
+          "waiting": 0,
+          "response": 0
+        },
+        {
+          "id": "P2",
+          "arrival": 1,
+          "burst": 3,
+          "start": 8,
+          "completion": 11,
+          "turnaround": 10,
+          "waiting": 7,
+          "response": 7
+        },
+        {
+          "id": "P3",
+          "arrival": 2,
+          "burst": 1,
+          "start": 5,
+          "completion": 6,
+          "turnaround": 4,
+          "waiting": 3,
+          "response": 3
+        },
+        {
+          "id": "P4",
+          "arrival": 4,
+          "burst": 2,
+          "start": 6,
+          "completion": 8,
+          "turnaround": 4,
+          "waiting": 2,
+          "response": 2
+        }
+      ],
+      "averages": {
+        "waiting": 3.0,
+        "turnaround": 5.75,
+        "response": 3.0
+      },
+      "algorithm": "SJF",
+      "timeline": [
+        {
+          "id": "P1",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "id": "P3",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "id": "P4",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "id": "P2",
+          "start": 8,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "processes": [
+        {
+          "id": "P1",
+          "arrival": 0,
+          "burst": 5,
+          "start": 0,
+          "completion": 11,
+          "turnaround": 11,
+          "waiting": 6,
+          "response": 0
+        },
+        {
+          "id": "P2",
+          "arrival": 1,
+          "burst": 3,
+          "start": 2,
+          "completion": 10,
+          "turnaround": 9,
+          "waiting": 6,
+          "response": 1
+        },
+        {
+          "id": "P3",
+          "arrival": 2,
+          "burst": 1,
+          "start": 4,
+          "completion": 5,
+          "turnaround": 3,
+          "waiting": 2,
+          "response": 2
+        },
+        {
+          "id": "P4",
+          "arrival": 4,
+          "burst": 2,
+          "start": 7,
+          "completion": 9,
+          "turnaround": 5,
+          "waiting": 3,
+          "response": 3
+        }
+      ],
+      "averages": {
+        "waiting": 4.25,
+        "turnaround": 7.0,
+        "response": 1.5
+      },
+      "algorithm": "ROUND_ROBIN",
+      "timeline": [
+        {
+          "id": "P1",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "id": "P2",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "id": "P3",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "id": "P1",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "id": "P4",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "id": "P2",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "id": "P1",
+          "start": 10,
+          "end": 11
+        }
+      ],
+      "quantum": 2
+    }
+  ],
+  "memory": [
+    {
+      "strategy": "FIRST_FIT",
+      "assignments": [
+        {
+          "id": "J1",
+          "requested": 212,
+          "block_index": 1,
+          "block_size": 500,
+          "fragmentation": 288
+        },
+        {
+          "id": "J2",
+          "requested": 417,
+          "block_index": 4,
+          "block_size": 600,
+          "fragmentation": 183
+        },
+        {
+          "id": "J3",
+          "requested": 112,
+          "block_index": 2,
+          "block_size": 200,
+          "fragmentation": 88
+        },
+        {
+          "id": "J4",
+          "requested": 426,
+          "block": null,
+          "fragmentation": null
+        }
+      ],
+      "allocated": 3,
+      "failed": 1,
+      "internal_fragmentation": 559,
+      "capacity": 1700,
+      "partition_utilization_percent": 76.47
+    },
+    {
+      "strategy": "BEST_FIT",
+      "assignments": [
+        {
+          "id": "J1",
+          "requested": 212,
+          "block_index": 3,
+          "block_size": 300,
+          "fragmentation": 88
+        },
+        {
+          "id": "J2",
+          "requested": 417,
+          "block_index": 1,
+          "block_size": 500,
+          "fragmentation": 83
+        },
+        {
+          "id": "J3",
+          "requested": 112,
+          "block_index": 2,
+          "block_size": 200,
+          "fragmentation": 88
+        },
+        {
+          "id": "J4",
+          "requested": 426,
+          "block_index": 4,
+          "block_size": 600,
+          "fragmentation": 174
+        }
+      ],
+      "allocated": 4,
+      "failed": 0,
+      "internal_fragmentation": 433,
+      "capacity": 1700,
+      "partition_utilization_percent": 94.12
+    },
+    {
+      "strategy": "WORST_FIT",
+      "assignments": [
+        {
+          "id": "J1",
+          "requested": 212,
+          "block_index": 4,
+          "block_size": 600,
+          "fragmentation": 388
+        },
+        {
+          "id": "J2",
+          "requested": 417,
+          "block_index": 1,
+          "block_size": 500,
+          "fragmentation": 83
+        },
+        {
+          "id": "J3",
+          "requested": 112,
+          "block_index": 3,
+          "block_size": 300,
+          "fragmentation": 188
+        },
+        {
+          "id": "J4",
+          "requested": 426,
+          "block": null,
+          "fragmentation": null
+        }
+      ],
+      "allocated": 3,
+      "failed": 1,
+      "internal_fragmentation": 659,
+      "capacity": 1700,
+      "partition_utilization_percent": 82.35
+    }
+  ],
+  "deadlock": {
+    "safe": true,
+    "safe_sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ],
+    "unfinished": [],
+    "need": [
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ],
+    "available_after_check": [
+      10,
+      5,
+      7
+    ]
+  },
+  "storage": [
+    {
+      "algorithm": "FCFS",
+      "direction": null,
+      "service_order": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        124,
+        65,
+        67
+      ],
+      "total_movement": 640,
+      "average_movement_per_request": 80.0
+    },
+    {
+      "algorithm": "SSTF",
+      "direction": null,
+      "service_order": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        124,
+        183
+      ],
+      "total_movement": 236,
+      "average_movement_per_request": 29.5
+    },
+    {
+      "algorithm": "SCAN",
+      "direction": "up",
+      "service_order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        199,
+        37,
+        14
+      ],
+      "total_movement": 331,
+      "average_movement_per_request": 41.38
+    }
+  ]
+}

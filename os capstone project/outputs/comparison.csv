@@ -1,0 +1,22 @@
+module,algorithm,metric,value
+CPU scheduling,FCFS,average_waiting,3.75
+CPU scheduling,FCFS,average_turnaround,6.50
+CPU scheduling,FCFS,average_response,3.75
+CPU scheduling,SJF,average_waiting,3.00
+CPU scheduling,SJF,average_turnaround,5.75
+CPU scheduling,SJF,average_response,3.00
+CPU scheduling,ROUND_ROBIN,average_waiting,4.25
+CPU scheduling,ROUND_ROBIN,average_turnaround,7.00
+CPU scheduling,ROUND_ROBIN,average_response,1.50
+Memory,FIRST_FIT,allocated_requests,3
+Memory,FIRST_FIT,internal_fragmentation,559
+Memory,FIRST_FIT,partition_utilization_percent,76.47
+Memory,BEST_FIT,allocated_requests,4
+Memory,BEST_FIT,internal_fragmentation,433
+Memory,BEST_FIT,partition_utilization_percent,94.12
+Memory,WORST_FIT,allocated_requests,3
+Memory,WORST_FIT,internal_fragmentation,659
+Memory,WORST_FIT,partition_utilization_percent,82.35
+Disk scheduling,FCFS,total_head_movement,640
+Disk scheduling,SSTF,total_head_movement,236
+Disk scheduling,SCAN,total_head_movement,331
